@@ -138,8 +138,6 @@ footer a{color:#e8f0f8}
 .fline{display:flex;gap:9px;align-items:flex-start;margin:7px 0;font-size:15px}
 .fline .ic{margin-top:3px;color:var(--gold)}
 .flink{display:block;padding:5px 0}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:14px}
-.stats span{background:rgba(255,255,255,.07);border-radius:8px;padding:8px 11px}
 .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:26px;padding-top:16px;font-size:13.5px;text-align:center}
 .bottombar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -4px 18px rgba(20,54,94,.08)}
 .bottombar a{text-align:center;padding:8px 2px 7px;font-size:12.5px;font-weight:600;color:var(--mut);min-height:56px}
@@ -171,7 +169,7 @@ footer a{color:#e8f0f8}
  .teachers{grid-template-columns:repeat(4,1fr)}
  .cards{grid-template-columns:repeat(3,1fr)}
  .cards.c2{grid-template-columns:1fr 1fr}
- .foot{grid-template-columns:1.3fr 1fr 1fr 1fr}
+ .foot{grid-template-columns:1.4fr 1fr 1fr}
  .bottombar{display:none}
  section{padding-top:44px}
 }
