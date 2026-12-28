@@ -173,3 +173,18 @@ footer a{color:#e8f0f8}
  .bottombar{display:none}
  section{padding-top:44px}
 }
+/* history + student summary */
+.hist p{margin:0 0 14px;line-height:1.85;text-align:justify}
+.hist h3{margin:18px 0 8px;color:#14365e}
+.heads{margin:0;padding-left:22px;line-height:1.9}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tbl{width:100%;border-collapse:collapse;min-width:560px;font-size:15px}
+.tbl th,.tbl td{padding:9px 10px;border-bottom:1px solid #e3e8f0;text-align:center}
+.tbl th{background:#14365e;color:#fff;font-weight:600}
+.tbl td:first-child,.tbl th:first-child{text-align:left}
+.tbl tr.total td{background:#eef2f8;font-weight:700;color:#14365e}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}
+.stat{background:#fff;border:1px solid #e3e8f0;border-radius:12px;padding:16px;text-align:center}
+.stat b{display:block;font-size:26px;color:#8b1e2d}
+.stat span{color:#5a6b80;font-size:14px}
+@media(max-width:560px){.stat b{font-size:21px}}
