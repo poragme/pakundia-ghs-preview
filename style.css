@@ -224,3 +224,9 @@ a,button{-webkit-tap-highlight-color:transparent}
  html{scroll-behavior:auto}
  *,*::before,*::after{transition:none!important;animation:none!important}
 }
+
+/* desktop nav icons 2026-12-30 */
+nav.main .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+nav.main .wrap::-webkit-scrollbar{display:none}
+nav.main a{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;padding:11px 9px;font-size:15px}
+nav.main a .ic{color:currentColor}
