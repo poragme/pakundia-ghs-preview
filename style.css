@@ -230,3 +230,16 @@ nav.main .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
 nav.main .wrap::-webkit-scrollbar{display:none}
 nav.main a{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;padding:11px 9px;font-size:15px}
 nav.main a .ic{color:currentColor}
+
+/* desktop nav icon colors 2026-12-30 */
+nav.main a:nth-child(1) .ic{color:#7dd3fc}
+nav.main a:nth-child(2) .ic{color:#fcd34d}
+nav.main a:nth-child(3) .ic{color:#6ee7b7}
+nav.main a:nth-child(4) .ic{color:#ffb4a2}
+nav.main a:nth-child(5) .ic{color:#c4b5fd}
+nav.main a:nth-child(6) .ic{color:#fdba74}
+nav.main a:nth-child(7) .ic{color:#5eead4}
+nav.main a:nth-child(8) .ic{color:#fde047}
+nav.main a:nth-child(9) .ic{color:#f9a8d4}
+nav.main a:nth-child(10) .ic{color:#bef264}
+nav.main a:nth-child(11) .ic{color:#67e8f9}
